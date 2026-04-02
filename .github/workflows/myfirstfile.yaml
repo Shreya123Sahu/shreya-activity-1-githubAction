@@ -1,0 +1,9 @@
+name: Run Shell Commands
+on: [push]
+
+jobs:
+  run-shell-command:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Echo a String
+/bin/bash: line 1: wq: command not found
